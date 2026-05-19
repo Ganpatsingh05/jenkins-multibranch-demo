@@ -9,6 +9,7 @@ pipeline {
         stage('Checkout') {
 
             steps {
+		echo 'This is development branch pipeline'
 
                 echo 'Code checkout completed'
 
